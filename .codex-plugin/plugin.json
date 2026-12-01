@@ -1,6 +1,6 @@
 {
   "name": "vidblitz",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Make faceless YouTube videos with Vidblitz from a topic or your own script: researched, narrated, edited and rendered, with thumbnails and YouTube texts.",
   "author": {
     "name": "Vidblitz",
@@ -10,31 +10,36 @@
   "homepage": "https://vidblitz.ai/developers",
   "repository": "https://github.com/vidblitz/skills",
   "license": "MIT",
-  "keywords": ["youtube", "faceless video", "video generation", "script to video", "mcp"],
+  "keywords": [
+    "youtube",
+    "faceless video",
+    "video generation",
+    "script to video",
+    "mcp"
+  ],
   "skills": "./skills/",
   "mcpServers": "./.mcp.json",
   "interface": {
     "displayName": "Vidblitz",
     "shortDescription": "Faceless YouTube videos",
-    "longDescription": "Vidblitz turns a topic or a script into a finished faceless YouTube video: it researches the topic or takes your script word for word, narrates it, finds and edits footage, animated scenes and music, and renders the video with thumbnails, title ideas, a description and chapters. Write the script together in the chat, then hand it to Vidblitz. Before production starts, Vidblitz quotes the exact credits and waits for your go; then it follows the video to the end and gives you the download links.",
+    "longDescription": "Vidblitz turns a topic or a script into a finished faceless YouTube video: it researches the topic or takes your script word for word, narrates it, finds and edits footage, animated scenes and music, and renders the video with thumbnails, title ideas, a description and chapters. Write the script together in the chat, then hand it to Vidblitz. Before production starts, Vidblitz tells you exactly what the video will use from your account and waits for your go; then it follows the video to the end and gives you the download links. Every video stays editable in the Vidblitz editor.",
     "developerName": "Prismosoft",
     "category": "Creativity",
     "capabilities": [
       "Make a YouTube video from a topic",
       "Turn your script into a narrated, edited video",
-      "Quotes the exact credits before spending any",
+      "Asks for your go before production starts",
       "Follows production and returns download links",
       "Thumbnails, title ideas, description and chapters"
     ],
     "websiteURL": "https://vidblitz.ai",
-    "supportURL": "https://vidblitz.ai/developers",
+    "supportURL": "https://feedback.vidblitz.ai/support",
     "privacyPolicyURL": "https://vidblitz.ai/privacy",
     "termsOfServiceURL": "https://vidblitz.ai/terms",
     "defaultPrompt": [
       "Make a 10-minute documentary about the Apollo 11 landing",
       "Write a 3-minute script about octopus intelligence and make it a video",
-      "How are my Vidblitz videos doing?",
-      "How many Vidblitz credits do I have?"
+      "How are my Vidblitz videos doing?"
     ],
     "brandColor": "#0b0c10",
     "brandColorDark": "#316fff",
@@ -83,6 +88,9 @@
             }
           ]
         }
+      },
+      "publication": {
+        "release_notes": "First release: make faceless YouTube videos from a topic or your own script, see the quote as a card, confirm with one tap, and follow production to the finished video, its thumbnails and YouTube texts."
       }
     }
   }

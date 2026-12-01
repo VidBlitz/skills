@@ -27,7 +27,7 @@ Apps that draw cards (MCP Apps) show `get_project` as a Vidblitz card: while the
 
 ## Make a video
 
-1. **Check the account**: `get_account`. Note the workspace name, `plan.active` and `credits.available`. Making videos needs an active plan: without one, tell the user to choose a plan in the Vidblitz app (Settings, Billing) and stop. `plan.concurrent_videos` is how many it may produce at once.
+1. **Check the account**: `get_account`. Note the workspace name, `plan.active` and `credits.available`. Making videos needs an active plan: without one, tell the user their workspace has no active plan and stop. `plan.concurrent_videos` is how many it may produce at once.
 2. **Agree on what to make** (see [Prompt or script](#prompt-or-script)). Ask only what matters: the topic or script, the audience, the length, and the quality tier if they care about cost. `get_options` lists the tiers with `credits_per_minute`, the languages and the length limits. `list_brand_profiles` lists saved voices, languages and looks; offer one if they have any.
 3. **Create**: `create_video` with `prompt` and/or `custom_script`, `tier` (`low`, `medium` by default, `high`), and optionally `brand_profile_id`, `content_reference_url` (a YouTube video whose story or facts it draws on) and `thumbnail_reference_url`. Send an `idempotency_key` you make up for this video, so a retry can't start a second one. It answers with a `request_id`.
 4. **Wait for the check**: `wait_for_video` with the `request_id` (or `get_video_request`). It ends at:
@@ -52,7 +52,7 @@ Apps that draw cards (MCP Apps) show `get_project` as a Vidblitz card: while the
 
 ## When something goes wrong
 
-- **`plan_required`** (402): no active plan. Tell the user to choose one in the app; don't retry.
+- **`plan_required`** (402): no active plan. Tell the user their workspace has none; don't retry.
 - **`concurrent_generation_limit`** (429): the workspace already produces as many videos as its plan allows. Wait for one to finish, or tell the user.
 - **`invalid_request`** (400): `issues` name the fields. Fix and retry.
 - **`failed`**: `failure` names the step that failed and its code. Unspent reserved credits are released. Tell the user, and send them `app_url` to contact support from the project. (`retry_video` exists but is for Vidblitz staff; others get 403.)

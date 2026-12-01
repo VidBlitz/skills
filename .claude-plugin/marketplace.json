@@ -12,7 +12,7 @@
       "name": "vidblitz",
       "source": "./",
       "description": "Make faceless YouTube videos from a topic or a script you write with Claude, with Vidblitz.",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "homepage": "https://vidblitz.ai/developers",
       "category": "productivity"
     }

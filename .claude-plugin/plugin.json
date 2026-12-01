@@ -1,6 +1,7 @@
 {
   "name": "vidblitz",
-  "version": "0.1.0",
+  "displayName": "Vidblitz",
+  "version": "0.1.1",
   "description": "Make faceless YouTube videos from a topic or a script you write with Claude, with Vidblitz. Connects the Vidblitz MCP server and teaches your agent to read out the quote and wait for your go before spending credits.",
   "author": {
     "name": "Vidblitz",
@@ -8,7 +9,18 @@
     "url": "https://vidblitz.ai"
   },
   "homepage": "https://vidblitz.ai/developers",
+  "documentationUrl": "https://vidblitz.ai/developers/mcp",
+  "supportUrl": "https://feedback.vidblitz.ai/support",
+  "privacyPolicyUrl": "https://vidblitz.ai/privacy",
+  "termsOfServiceUrl": "https://vidblitz.ai/terms",
   "repository": "https://github.com/vidblitz/skills",
   "license": "MIT",
-  "keywords": ["youtube", "faceless video", "video generation", "script to video", "mcp"]
+  "keywords": [
+    "youtube",
+    "faceless video",
+    "video generation",
+    "script to video",
+    "mcp"
+  ],
+  "icon": "./assets/logo.png"
 }
