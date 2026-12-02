@@ -5,7 +5,7 @@ description: Make faceless YouTube videos (documentaries, explainers, top-10 lis
 
 # Vidblitz
 
-Vidblitz makes long-form faceless YouTube videos: it researches the topic (or takes the user's script word for word), narrates it, finds and edits footage, animated scenes and music, and renders the video with its thumbnails, title ideas, description and chapters. A ten-minute video takes one to three hours to produce.
+Vidblitz makes long-form faceless YouTube videos: it researches the topic (or takes the user's script word for word), narrates it, finds and edits footage, animated scenes and music, and renders the video with its thumbnails, title ideas, description and chapters. A 15-minute video takes around 1 hour to produce.
 
 ## The one rule: quote, tell, wait for the go
 
