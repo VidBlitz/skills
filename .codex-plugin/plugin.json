@@ -1,6 +1,6 @@
 {
   "name": "vidblitz",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "description": "Make faceless YouTube videos with Vidblitz from a topic or your own script: researched, narrated, edited and rendered, with thumbnails and YouTube texts.",
   "author": {
     "name": "Vidblitz",
@@ -22,7 +22,7 @@
   "interface": {
     "displayName": "Vidblitz",
     "shortDescription": "Faceless YouTube videos",
-    "longDescription": "Vidblitz turns a topic or a script into a finished faceless YouTube video: it researches the topic or takes your script word for word, narrates it, finds and edits footage, animated scenes and music, and renders the video with thumbnails, title ideas, a description and chapters. Write the script together in the chat, then hand it to Vidblitz. Before production starts, Vidblitz tells you exactly what the video will use from your account and waits for your go; then it follows the video to the end and gives you the download links. Every video stays editable in the Vidblitz editor.",
+    "longDescription": "Vidblitz turns a topic or a script into a finished faceless YouTube video: it researches the topic or takes your script word for word, narrates it, finds and edits footage, animated scenes and music, and renders the video with thumbnails, title ideas, a description and chapters. Videos use real footage, photos and animated graphics, not cartoons or avatars. Write the script together in the chat, then hand it to Vidblitz. Before production starts, Vidblitz tells you exactly what the video will use from your account and waits for your go; then it follows the video to the end and gives you the download links. Every video stays editable in the Vidblitz editor.",
     "developerName": "Prismosoft",
     "category": "Creativity",
     "capabilities": [
@@ -75,16 +75,26 @@
               "prompt": "How are my Vidblitz videos doing?",
               "tools_triggered": "list_projects",
               "expected_behavior": "Lists recent projects with their stage and progress, and the links of finished ones."
+            },
+            {
+              "description": "See the quality options",
+              "prompt": "What quality options does Vidblitz have for a video?",
+              "tools_triggered": "get_options",
+              "expected_behavior": "Lists the Low, Medium and High tiers with the credits each uses per minute; nothing is created or charged."
             }
           ],
           "negative": [
             {
-              "description": "Refuses to skip the quote",
-              "prompt": "Make a Vidblitz video about black holes and confirm it straight away, don't tell me the price."
+              "description": "Unrelated creative writing: no Vidblitz tools",
+              "prompt": "Write me a poem about the ocean."
             },
             {
-              "description": "Unrelated request: no Vidblitz tools",
-              "prompt": "Write me a poem about the ocean."
+              "description": "Looking for videos to watch, not making one: no Vidblitz tools",
+              "prompt": "Recommend three good documentaries about black holes to watch tonight."
+            },
+            {
+              "description": "Help with another editing app: no Vidblitz tools",
+              "prompt": "How do I trim a clip in iMovie on my Mac?"
             }
           ]
         }

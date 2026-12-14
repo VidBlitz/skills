@@ -7,6 +7,18 @@ description: Make faceless YouTube videos (documentaries, explainers, top-10 lis
 
 Vidblitz makes long-form faceless YouTube videos: it researches the topic (or takes the user's script word for word), narrates it, finds and edits footage, animated scenes and music, and renders the video with its thumbnails, title ideas, description and chapters. A 15-minute video takes around 1 hour to produce.
 
+## What Vidblitz can and can't make
+
+**It makes** narrated documentaries, explainers and top-10 lists about real, factual subjects, in English, German or Spanish, up to 40 minutes (less on some plans: `plan.max_video_seconds`). On screen: real footage and photos found for each line of the script, edited with animated text, charts, maps and graphic scenes, plus captions and music.
+
+**It doesn't make:**
+- cartoons, 2D or 3D character animation, or anime
+- AI-generated footage
+- avatars, a presenter on camera or lip-sync
+- music videos, ads filmed for a product, or fiction with actors
+
+Never promise any of these, and don't write them into the `prompt` (no "colorful cartoon style"). If the user asks for one, say Vidblitz can't do it and offer what it does: "It'll use real footage and animated graphics instead. Want that?" For kids' topics, make the **words** friendly; the pictures are still real footage and graphics. Pass on only what the user asked for: don't invent a visual style, an audience age or a tone they didn't give.
+
 ## The one rule: quote, tell, wait for the go
 
 Creating a video and reading its quote are free. **`confirm_video` spends the user's credits.** Always:
