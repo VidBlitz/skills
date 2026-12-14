@@ -1,6 +1,6 @@
 {
   "name": "vidblitz",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Make faceless YouTube videos with Vidblitz from a topic or your own script: researched, narrated, edited and rendered, with thumbnails and YouTube texts.",
   "author": {
     "name": "Vidblitz",
@@ -37,8 +37,8 @@
     "privacyPolicyURL": "https://vidblitz.ai/privacy",
     "termsOfServiceURL": "https://vidblitz.ai/terms",
     "defaultPrompt": [
-      "Make a 10-minute documentary about the Apollo 11 landing",
-      "Write a 3-minute script about octopus intelligence and make it a video",
+      "Make a short documentary about the Apollo 11 landing",
+      "Write a one-minute script about octopus intelligence and make it a video",
       "How are my Vidblitz videos doing?"
     ],
     "brandColor": "#0b0c10",
@@ -60,7 +60,7 @@
             },
             {
               "description": "Start a video and read out its quote",
-              "prompt": "Make a 5-minute Vidblitz video about how volcanoes form, for kids.",
+              "prompt": "Make a 1-minute Vidblitz video about how volcanoes form, for kids.",
               "tools_triggered": "get_account, create_video, wait_for_video",
               "expected_behavior": "Creates the video request, waits until the project is awaiting_confirmation, tells the user the exact credits, duration and warnings, and asks before confirming."
             },
